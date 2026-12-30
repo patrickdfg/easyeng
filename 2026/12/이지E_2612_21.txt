@@ -1,0 +1,15 @@
+# 이지E_2612_21.mp3
+# model: faster-whisper small (cpu/int8)
+# language: en (1.00)
+# duration: 00:34
+
+[00:00] Monday, December 21st.
+[00:06] I fell for it until I was about eight.
+[00:10] Did you believe in Santa Claus when you were a kid?
+[00:14] Totally.
+[00:15] My parents really went out of their way to make it believable.
+[00:20] Mine too.
+[00:21] They even left cookies and milk by the fireplace.
+[00:25] I fell for it until I was about eight.
+[00:29] I came here.
+[00:30] I was pretty disappointed when I found out.

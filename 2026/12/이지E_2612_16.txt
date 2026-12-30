@@ -1,0 +1,13 @@
+# 이지E_2612_16.mp3
+# model: faster-whisper small (cpu/int8)
+# language: en (0.99)
+# duration: 00:30
+
+[00:00] Wednesday, December 16th Just don't let it get to you.
+[00:09] Mrs. Her complained about the noise again.
+[00:13] Just don't let it get to you.
+[00:15] She complains about everything.
+[00:18] I know, but her comments keep bothering me.
+[00:22] Just tune it out.
+[00:24] Don't take it to heart.
+[00:26] I wish I were better at letting things go.

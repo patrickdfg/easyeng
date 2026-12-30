@@ -1,0 +1,13 @@
+# 이지E_2612_28.mp3
+# model: faster-whisper small (cpu/int8)
+# language: en (1.00)
+# duration: 00:32
+
+[00:00] Monday, December 28th.
+[00:06] I tend to keep things to myself.
+[00:10] Is there anything you wish you'd done differently this year?
+[00:13] I wish I'd spoken up more.
+[00:16] I tend to keep things to myself.
+[00:19] Well, no point beating yourself up over it.
+[00:23] True, but if I could do it over, I'd handle a few things differently.
+[00:28] Hey, there's always next year.

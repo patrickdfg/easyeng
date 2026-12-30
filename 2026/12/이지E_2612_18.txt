@@ -1,0 +1,12 @@
+# 이지E_2612_18.mp3
+# model: faster-whisper small (cpu/int8)
+# language: en (1.00)
+# duration: 00:31
+
+[00:00] Friday, December 18th.
+[00:05] I'm running out of patience.
+[00:09] I've asked Tom three times to take those boxes downstairs.
+[00:15] And he still hasn't done it?
+[00:17] Nope. It goes in one ear and out the other.
+[00:21] Maybe he's just absent-minded. I can be like that, too.
+[00:26] Maybe, but I'm running out of patience.

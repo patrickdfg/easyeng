@@ -1,0 +1,12 @@
+# 이지E_2612_03.mp3
+# model: faster-whisper small (cpu/int8)
+# language: en (1.00)
+# duration: 00:31
+
+[00:00] Thursday, December 3rd, I get things done much faster now.
+[00:09] AI has really changed the way I work.
+[00:13] Me too.
+[00:15] I get things done much faster now.
+[00:18] I use it to summarize long documents.
+[00:22] I even use it to come up with ideas when I'm stuck.
+[00:27] Looks like having an extra pair of hands.

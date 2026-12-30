@@ -36,9 +36,13 @@
 
 > 참고: 원본 압축에 함께 들어 있던 `이지잉글리시_2612_전체.zip`은 개별 MP3 23개와 내용이 완전히 같은 중복 묶음(25MB)이라 제외하고, 개별 파일만 올렸습니다.
 
+## 받아쓰기 대본 (.txt)
+
+`2026/12/` MP3 23개 옆에 같은 이름의 `.txt` 대본이 함께 들어 있습니다(예: [2026/12/이지E_2612_01.txt](2026/12/이지E_2612_01.txt)). [faster-whisper](https://github.com/SYSTRAN/faster-whisper) `small` 모델(CPU int8)로 받아썼고, 형식은 파일 상단 헤더(`# 파일명`, 모델, 감지 언어, 길이) + 본문 `[MM:SS] 문장` 줄입니다. 다시 뽑으려면 `python scripts/transcribe.py --folder 2026/12 --overwrite`.
+
 ## 자동 받아쓰기 (GitHub Actions)
 
-MP3를 `2026/12/` 같은 폴더에 올려 `main`에 push하면 GitHub Actions(`Transcribe MP3`)가 [faster-whisper](https://github.com/SYSTRAN/faster-whisper)(`small`, CPU int8)로 받아쓰기를 돌려, MP3 옆에 같은 이름의 `.txt` 대본을 자동으로 커밋합니다.
+`.github/workflows/transcribe-mp3.yml` 워크플로를 저장소에 넣어 두면, MP3를 `2026/12/` 같은 폴더에 올려 `main`에 push할 때 GitHub Actions(`Transcribe MP3`)가 [faster-whisper](https://github.com/SYSTRAN/faster-whisper)(`small`, CPU int8)로 받아쓰기를 돌려 MP3 옆에 같은 이름의 `.txt` 대본을 자동으로 커밋합니다.
 
 - 수동 실행: GitHub **Actions** 탭 → **Transcribe MP3** → **Run workflow**
   - `folder`: 대상 폴더 (기본 `2026/12`)

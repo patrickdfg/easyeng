@@ -1,0 +1,12 @@
+# 이지E_2612_22.mp3
+# model: faster-whisper small (cpu/int8)
+# language: en (1.00)
+# duration: 00:27
+
+[00:00] Tuesday, December 22nd.
+[00:06] What do you remember most?
+[00:09] This song always brings back memories of Christmas.
+[00:13] What do you remember most?
+[00:16] We'd stay up late, hoping to catch Santa in the act.
+[00:20] Did you ever manage to?
+[00:22] No, but looking back, that was half the fun.

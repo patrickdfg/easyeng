@@ -1,0 +1,11 @@
+# 이지E_2612_09.mp3
+# model: faster-whisper small (cpu/int8)
+# language: en (1.00)
+# duration: 00:32
+
+[00:00] Wednesday, December 9th. It was way too long.
+[00:08] AI gave me an answer, but it was way too long.
+[00:14] Why don't you ask it to make it shorter?
+[00:17] You mean I can keep asking follow-up questions?
+[00:21] Of course! You can even ask it to explain things more simply.
+[00:26] Oh, I think I've been using it the wrong way.

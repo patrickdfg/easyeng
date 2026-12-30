@@ -1,0 +1,14 @@
+# 이지E_2612_17.mp3
+# model: faster-whisper small (cpu/int8)
+# language: en (0.99)
+# duration: 00:30
+
+[00:00] Thursday, December 17th.
+[00:06] That sounds like her.
+[00:08] Lisa stayed late yesterday to help me finish my report.
+[00:13] That sounds like her.
+[00:15] She always goes out of her way to help people.
+[00:19] And I didn't even ask her to stay.
+[00:22] She's the kind of person who always helps others.
+[00:26] Yeah.
+[00:27] She can always count on her.

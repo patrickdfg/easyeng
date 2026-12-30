@@ -1,0 +1,14 @@
+# 이지E_2612_11.mp3
+# model: faster-whisper small (cpu/int8)
+# language: en (1.00)
+# duration: 00:36
+
+[00:00] Friday, December 11th.
+[00:06] Those jobs may be harder for AI to replace.
+[00:10] You know Sarah just became a Pilates instructor?
+[00:14] Yeah, so I heard.
+[00:17] And Lisa is training to be a hair designer.
+[00:21] Those jobs may be harder for AI to replace.
+[00:24] Right.
+[00:26] They both require hands-on skills and a human touch.
+[00:31] Maybe jobs that involve people will become even more valuable.

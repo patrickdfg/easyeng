@@ -1,0 +1,13 @@
+# 이지E_2612_15.mp3
+# model: faster-whisper small (cpu/int8)
+# language: en (1.00)
+# duration: 00:33
+
+[00:00] Tuesday, December 15th Maybe I'm reading too much into it.
+[00:10] I sent my boss a message this morning, but he still hasn't answered.
+[00:15] He rarely replies right away.
+[00:18] I wouldn't worry about it.
+[00:20] Maybe I'm reading too much into it.
+[00:23] You do tend to overthink things sometimes.
+[00:27] I know.
+[00:28] I always wonder if I've said something wrong.

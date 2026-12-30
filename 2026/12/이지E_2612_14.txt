@@ -1,0 +1,13 @@
+# 이지E_2612_14.mp3
+# model: faster-whisper small (cpu/int8)
+# language: en (1.00)
+# duration: 00:32
+
+[00:00] Monday, December 14th.
+[00:06] He says he needs time to warm up to people.
+[00:10] I tried talking to Kevin at lunch, but he didn't say much.
+[00:15] Give him some time.
+[00:17] He says he needs time to warm up to people.
+[00:21] I guess I'm the same way.
+[00:24] He's actually pretty funny once you get to know him.
+[00:28] Well, he's already starting to grow on me.

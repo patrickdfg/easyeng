@@ -1,0 +1,14 @@
+# 이지E_2612_01.mp3
+# model: faster-whisper small (cpu/int8)
+# language: en (1.00)
+# duration: 00:49
+
+[00:00] This recording is legally copyrighted by EBS.
+[00:11] This is Easy English, December 2026.
+[00:23] Tuesday December 1st I use it almost every day.
+[00:29] Do you use AI much these days?
+[00:32] Yeah, I use it almost every day.
+[00:37] What do you usually use it for?
+[00:39] Mostly for writing emails and looking up information.
+[00:44] Same here.
+[00:46] It saves me a lot of time.

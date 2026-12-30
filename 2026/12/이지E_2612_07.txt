@@ -1,0 +1,14 @@
+# 이지E_2612_07.mp3
+# model: faster-whisper small (cpu/int8)
+# language: en (1.00)
+# duration: 00:30
+
+[00:00] Monday, December 7th.
+[00:06] I noticed before I uploaded it.
+[00:09] I almost uploaded a work document to AI yesterday.
+[00:14] Did it have any personal information in it?
+[00:18] Yeah.
+[00:19] Luckily, I noticed before I uploaded it.
+[00:22] You have to be careful what you share with AI.
+[00:26] Definitely.
+[00:27] Better safe than sorry.

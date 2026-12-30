@@ -1,0 +1,14 @@
+# 이지E_2612_29.mp3
+# model: faster-whisper small (cpu/int8)
+# language: en (1.00)
+# duration: 00:28
+
+[00:00] Tuesday, December 29th.
+[00:05] I'm not quite over it yet.
+[00:09] Are you still mad at Jake?
+[00:11] A little.
+[00:13] I know I shouldn't hold a grudge, but he really crossed the line.
+[00:18] Has he apologized?
+[00:19] Sort of, but I'm not quite over it yet.
+[00:23] Fair enough.
+[00:25] Some things take time to get past.

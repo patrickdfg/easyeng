@@ -1,0 +1,16 @@
+# 이지E_2612_31.mp3
+# model: faster-whisper small (cpu/int8)
+# language: en (1.00)
+# duration: 00:46
+
+[00:00] Thursday, December 31st.
+[00:06] Any big resolutions for next year?
+[00:10] Any big resolutions for next year?
+[00:13] Nothing big.
+[00:14] I'm trying to get into the habit of walking every morning.
+[00:18] Smart!
+[00:19] It's easier to stick with something when you start small.
+[00:24] That's the plan.
+[00:25] I want to make it part of my routine.
+[00:28] Yep, that's the best way to make it stick.
+[00:37] This is the end of Easy English.

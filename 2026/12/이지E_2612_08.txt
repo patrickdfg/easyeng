@@ -1,0 +1,11 @@
+# 이지E_2612_08.mp3
+# model: faster-whisper small (cpu/int8)
+# language: en (1.00)
+# duration: 00:29
+
+[00:00] Tuesday, December 8th. Can it generate ideas for me?
+[00:09] I'm having trouble coming up with ideas for my presentation.
+[00:14] Why don't you ask AI to help?
+[00:17] Can it generate ideas for me?
+[00:20] Sure. Just tell it exactly what you're looking for.
+[00:25] I'll give it a try and see what it comes up with.

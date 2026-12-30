@@ -1,0 +1,13 @@
+# 이지E_2612_02.mp3
+# model: faster-whisper small (cpu/int8)
+# language: en (1.00)
+# duration: 00:33
+
+[00:00] Wednesday, December 2.
+[00:06] What kind of prompt did you give it?
+[00:09] I asked AI to plan my trip, but the answer wasn't very helpful.
+[00:16] What kind of prompt did you give it?
+[00:19] I just said, plan a trip to New York.
+[00:23] Try giving it more details about what you want.
+[00:27] Good point.
+[00:29] I guess the prompt really matters.

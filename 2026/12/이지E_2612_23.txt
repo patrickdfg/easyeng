@@ -1,0 +1,16 @@
+# 이지E_2612_23.mp3
+# model: faster-whisper small (cpu/int8)
+# language: en (1.00)
+# duration: 00:30
+
+[00:00] Wednesday, December 23rd.
+[00:06] I know exactly what she likes.
+[00:09] So, what did you get your sister for Christmas?
+[00:13] A scarf.
+[00:14] She'd had her eye on it for a while.
+[00:17] Nice!
+[00:18] You know her pretty well.
+[00:20] I do.
+[00:21] I know exactly what she likes.
+[00:25] Lucky her.
+[00:26] I still have no idea what to get my brother.

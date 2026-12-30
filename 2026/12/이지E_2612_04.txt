@@ -1,0 +1,14 @@
+# 이지E_2612_04.mp3
+# model: faster-whisper small (cpu/int8)
+# language: en (0.99)
+# duration: 00:32
+
+[00:00] Friday, December 4th.
+[00:06] Just make sure the information is correct.
+[00:10] This answer from AI sounds pretty convincing.
+[00:14] Just make sure the information is correct.
+[00:18] You mean AI can get things wrong?
+[00:21] Sure.
+[00:22] I always double-check important information.
+[00:26] Good idea.
+[00:27] I shouldn't take everything at face value.

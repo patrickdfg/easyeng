@@ -1,0 +1,17 @@
+# 이지E_2612_30.mp3
+# model: faster-whisper small (cpu/int8)
+# language: en (1.00)
+# duration: 00:29
+
+[00:00] I've decided I'm not carrying all this baggage into the new year.
+[00:07] What do you mean?
+[00:08] I'm done dwelling on things I can't change.
+[00:12] Good for you.
+[00:13] Sometimes, you just have to leave the past where it belongs.
+[00:18] Exactly.
+[00:19] New year.
+[00:20] Clean slate.
+[00:21] I've decided I'm not carrying all this baggage into the new year.
+[00:25] What do you mean?
+[00:26] New year.
+[00:27] Clean slate.

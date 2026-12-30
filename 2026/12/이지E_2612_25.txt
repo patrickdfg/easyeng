@@ -1,0 +1,13 @@
+# 이지E_2612_25.mp3
+# model: faster-whisper small (cpu/int8)
+# language: en (1.00)
+# duration: 00:31
+
+[00:00] Friday, December 25th It's not really my thing.
+[00:09] I got this sweater for Christmas, but it's not really my thing.
+[00:14] Why don't you exchange it for something else?
+[00:17] I might.
+[00:18] I just hope they kept the receipt.
+[00:22] Some stores will let you exchange items without one.
+[00:26] Good.
+[00:27] I'll stop by the mall tomorrow after work.

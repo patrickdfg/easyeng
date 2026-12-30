@@ -1,0 +1,13 @@
+# 이지E_2612_24.mp3
+# model: faster-whisper small (cpu/int8)
+# language: en (1.00)
+# duration: 00:30
+
+[00:00] Thursday, December 24th.
+[00:06] Just go with something everyone can use.
+[00:10] Are you joining the gift exchange at work this year?
+[00:14] Yeah, but I never know what to get.
+[00:18] Just go with something everyone can use.
+[00:21] Maybe a coffee mug or a gift card?
+[00:25] Sure.
+[00:26] You can't really go wrong with a gift card.

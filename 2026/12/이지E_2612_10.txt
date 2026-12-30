@@ -1,0 +1,13 @@
+# 이지E_2612_10.mp3
+# model: faster-whisper small (cpu/int8)
+# language: en (1.00)
+# duration: 00:34
+
+[00:00] Thursday, December 10th, AI is changing the job market so fast.
+[00:10] Did you hear that Mike lost his job last month?
+[00:14] Yeah.
+[00:15] His company is using AI to do some of his work now.
+[00:20] It makes me wonder if our jobs are at stake too.
+[00:24] I know.
+[00:25] AI is changing the job market so fast.
+[00:29] I guess we need to keep learning new skills.
