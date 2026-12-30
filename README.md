@@ -35,3 +35,14 @@
 각 파일은 번호(01~31 중 23개) 순서대로 정렬되어 있습니다. 일부 번호(05, 06, 12, 13, 19, 20, 26, 27)는 원본 12월호 구성에 포함되어 있지 않습니다.
 
 > 참고: 원본 압축에 함께 들어 있던 `이지잉글리시_2612_전체.zip`은 개별 MP3 23개와 내용이 완전히 같은 중복 묶음(25MB)이라 제외하고, 개별 파일만 올렸습니다.
+
+## 자동 받아쓰기 (GitHub Actions)
+
+MP3를 `2026/12/` 같은 폴더에 올려 `main`에 push하면 GitHub Actions(`Transcribe MP3`)가 [faster-whisper](https://github.com/SYSTRAN/faster-whisper)(`small`, CPU int8)로 받아쓰기를 돌려, MP3 옆에 같은 이름의 `.txt` 대본을 자동으로 커밋합니다.
+
+- 수동 실행: GitHub **Actions** 탭 → **Transcribe MP3** → **Run workflow**
+  - `folder`: 대상 폴더 (기본 `2026/12`)
+  - `model`: `base` / `small` / `medium` (기본 `small`)
+  - `limit`: 이번 실행에서 처리할 최대 파일 수 (기본 `0` = 아직 `.txt`가 없는 MP3 전체)
+- 대본 형식: 파일 상단 헤더(`# 파일명`, 모델, 감지 언어, 길이) + 본문 `[MM:SS] 문장` 줄
+- 이미 `.txt`가 있는 MP3는 건너뜁니다(`scripts/transcribe.py --folder 2026/12 --overwrite`로 강제 재생성).
